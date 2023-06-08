@@ -1,6 +1,8 @@
 import cv2
 import numpy as np
 
+import utils.transport
+import utils.session
 # Set the known width of the QR code in inches
 KNOWN_WIDTH = 2.0
 
